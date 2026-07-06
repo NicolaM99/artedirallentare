@@ -738,8 +738,54 @@ a { color: inherit; }
     color: var(--gold-light);
 }
 
-/* ── RESPONSIVE ─────────────────────────────────────────────────────── */
+/* ── RESPONSIVE & MOBILE MENU ───────────────────────────────────────── */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    z-index: 210;
+}
+
+.hamburger {
+    display: block;
+    position: relative;
+    width: 20px;
+    height: 2px;
+    background-color: var(--text-ink);
+    transition: background-color 0.2s var(--ease);
+}
+
+.hamburger::before, .hamburger::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 2px;
+    background-color: var(--text-ink);
+    transition: transform 0.2s var(--ease);
+}
+
+.hamburger::before { top: -6px; left: 0; }
+.hamburger::after { bottom: -6px; left: 0; }
+
+.menu-toggle[aria-expanded="true"] .hamburger {
+    background-color: transparent;
+}
+
+.menu-toggle[aria-expanded="true"] .hamburger::before {
+    transform: translateY(6px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] .hamburger::after {
+    transform: translateY(-6px) rotate(-45deg);
+}
+
 @media (max-width: 860px) {
+    .menu-toggle {
+        display: block;
+    }
+
     .hero-container {
         grid-template-columns: 1fr;
         text-align: center;
@@ -759,7 +805,37 @@ a { color: inherit; }
     }
     .format-grid { grid-template-columns: 1fr; max-width: 420px; }
 
-    .header-nav { display: none; }
+    /* Navigazione su Mobile: diventa un overlay a schermo intero */
+    .header-nav {
+        display: none;
+        flex-direction: column;
+        position: fixed;
+        top: 0; left: 0; right: 0; bottom: 0;
+        height: 100vh;
+        width: 100vw;
+        background-color: var(--bg-paper);
+        padding: 120px 24px 40px 24px;
+        gap: 28px;
+        justify-content: flex-start;
+        align-items: center;
+        z-index: 199;
+        overflow-y: auto;
+    }
+
+    .header-nav.active {
+        display: flex;
+    }
+
+    .header-nav .nav-link {
+        font-size: 16px;
+        letter-spacing: 0.1em;
+    }
+
+    .header-nav .nav-cta {
+        font-size: 14px;
+        padding: 12px 32px;
+        margin-top: 12px;
+    }
 }
 
 @media (max-width: 520px) {

@@ -29,6 +29,9 @@
     <header class="site-header" role="banner">
         <div class="header-container">
             <a href="index.html" class="logo" aria-label="Nicola Mastromarino">Nicola Mastromarino</a>
+            <button class="menu-toggle" aria-label="Apri menu" aria-expanded="false" style="display: none;">
+                <span class="hamburger"></span>
+            </button>
             <nav class="header-nav" aria-label="Navigazione principale">
                 <a href="#synopsis" class="nav-link">Il Libro</a>
                 <a href="#themes" class="nav-link">I Temi</a>
@@ -293,5 +296,32 @@
         </div>
     </footer>
 
+    <!-- Script per Menu Hamburger Mobile -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const headerNav = document.querySelector('.header-nav');
+            const navLinks = document.querySelectorAll('.header-nav a');
+
+            if (menuToggle && headerNav) {
+                // Toggle Menu
+                menuToggle.addEventListener('click', () => {
+                    const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+                    menuToggle.setAttribute('aria-expanded', !isExpanded);
+                    headerNav.classList.toggle('active');
+                    document.body.style.overflow = isExpanded ? '' : 'hidden'; // Evita scroll di sfondo
+                });
+
+                // Chiudi il menu quando si clicca un link
+                navLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        menuToggle.setAttribute('aria-expanded', 'false');
+                        headerNav.classList.remove('active');
+                        document.body.style.overflow = '';
+                    });
+                });
+            }
+        });
+    </script>
 </body>
 </html>
