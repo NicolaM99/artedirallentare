@@ -296,6 +296,9 @@
                     Viviamo immersi in flussi digitali veloci che plasmano la nostra biologia. Questo test misura in tempo reale il tuo livello di iper-accelerazione mentale attraverso due piccoli test scientifici di inazione e attenzione.
                 </p>
                 <button class="btn-test" id="btn-start">Inizia l'Esperimento</button>
+                <a href="index.html" class="back-link" style="margin-top: 24px;">
+                    <span aria-hidden="true">←</span> Torna alla pagina del libro
+                </a>
             </div>
 
             <!-- SCHERMATA 2: IL TEST DEL SILENZIO (INAZIONE) -->
@@ -366,11 +369,11 @@
                     <a href="index.html#purchase" class="btn-test" id="cta-buy-book">Scopri come disintossicarti</a>
                     <a href="index.html" class="btn-test" style="background-color: var(--text-muted);">Torna alla Home</a>
                 </div>
+                <a href="index.html" class="back-link" style="margin-top: 24px;">
+                    <span aria-hidden="true">←</span> Torna alla pagina del libro
+                </a>
             </div>
 
-            <a href="index.html" class="back-link">
-                <span aria-hidden="true">←</span> Torna alla pagina del libro
-            </a>
         </div>
 
     </main>
@@ -484,10 +487,9 @@
                 window.addEventListener('keydown', triggerFailure);
                 window.addEventListener('click', triggerFailure);
                 window.addEventListener('touchstart', triggerFailure);
+                // Fix Bug 1+2: wheel aggiunto qui (non a livello modulo) per evitare falsi negativi pre-test e per garantire rilevamento al retry
+                window.addEventListener('wheel', triggerFailure);
             }
-
-            // Aggiungiamo un listener speciale per scroll (compatibilità cross-browser)
-            window.addEventListener('wheel', triggerFailure);
 
             function stopListeningForInputs() {
                 window.removeEventListener('mousemove', triggerFailure);
@@ -558,7 +560,7 @@
                     resultsDescription.innerHTML = "Il tuo cervello è estremamente veloce nell'assorbire informazioni superficiali sotto stress (fase di scanning), ma ha una <strong>grave intolleranza alla quiete</strong> e all'inazione (fase di silenzio). Riesci a performare sotto pressione, ma il costo biologico in termini di affaticamento mentale a lungo termine è elevatissimo.";
                 } else if (!silenceFailed && !quizAnswerCorrect) {
                     resultsTitle.innerText = "Contemplativo Frammentato 🌀";
-                    resultsDescription.innerHTML = "Riesci a concederti istanti di quiete fisica (hai superato la prova di silenzio), ma la tua attenzione profonda è comunque **fragile** sotto il bombardamento rapido delle informazioni. Tendi a perdere il significato del testo a favore di un sovraccarico cognitivo dovuto al flusso costante.";
+                    resultsDescription.innerHTML = "Riesci a concederti istanti di quiete fisica (hai superato la prova di silenzio), ma la tua attenzione profonda è comunque <strong>fragile</strong> sotto il bombardamento rapido delle informazioni. Tendi a perdere il significato del testo a favore di un sovraccarico cognitivo dovuto al flusso costante.";
                 } else {
                     resultsTitle.innerText = "Mente in Equilibrio 🍃";
                     resultsDescription.innerHTML = "Complimenti! Dimostri un ottimo controllo dell'inazione consapevole e un'attenzione profonda solida, capace di estrarre significato anche sotto pressione temporale. Sei una mosca bianca in questa era frenetica.";
