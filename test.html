@@ -36,16 +36,19 @@
             padding: 0 24px;
             width: 100%;
             flex-grow: 1;
+            display: flex;
+            align-items: center;
         }
 
         .test-card {
             background-color: var(--bg-cream);
             border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 48px 40px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
-            transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
-            min-height: 400px;
+            border-radius: 16px;
+            padding: 56px 48px;
+            box-shadow: 0 12px 40px rgba(26, 33, 48, 0.04);
+            transition: all 0.5s var(--ease);
+            min-height: 460px;
+            width: 100%;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -55,17 +58,40 @@
             overflow: hidden;
         }
 
+        .test-card:hover {
+            box-shadow: 0 20px 50px rgba(26, 33, 48, 0.06);
+            transform: translateY(-2px);
+        }
+
         .test-card.dark-theme {
             background-color: var(--bg-night);
             border-color: var(--border-dark);
             color: var(--text-light);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+        }
+
+        /* Schermate del test con fade-in */
+        .test-screen {
+            display: none;
+            width: 100%;
+            animation: screenFadeIn 0.6s var(--ease) forwards;
+        }
+
+        @keyframes screenFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
         .step-indicator {
             font-family: var(--font-sans);
             font-size: 11px;
-            letter-spacing: 0.15em;
+            letter-spacing: 0.18em;
             text-transform: uppercase;
             color: var(--gold);
             margin-bottom: 24px;
@@ -75,9 +101,10 @@
         .test-title {
             font-family: var(--font-serif);
             font-size: clamp(24px, 4vw, 36px);
-            line-height: 1.3;
+            line-height: 1.35;
             color: var(--text-ink);
-            margin-bottom: 20px;
+            margin-bottom: 24px;
+            font-weight: 700;
         }
 
         .dark-theme .test-title {
@@ -88,7 +115,7 @@
             font-size: 16px;
             color: var(--text-muted);
             margin-bottom: 32px;
-            line-height: 1.6;
+            line-height: 1.65;
         }
 
         .dark-theme .test-description {
@@ -100,56 +127,64 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            padding: 14px 32px;
+            padding: 16px 36px;
             background-color: var(--text-ink);
             color: #ffffff;
             font-family: var(--font-sans);
-            font-weight: 500;
-            font-size: 14px;
-            border-radius: 6px;
+            font-weight: 600;
+            font-size: 13px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            border-radius: 4px;
             text-decoration: none;
             border: none;
             cursor: pointer;
-            transition: background-color 0.2s var(--ease), transform 0.2s var(--ease);
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: all 0.3s var(--ease);
+            box-shadow: 0 4px 14px rgba(26, 33, 48, 0.12);
         }
 
         .btn-test:hover {
             background-color: var(--gold);
             transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(154, 116, 72, 0.25);
         }
 
         .dark-theme .btn-test {
             background-color: var(--gold);
             color: #ffffff;
+            box-shadow: 0 4px 14px rgba(154, 116, 72, 0.15);
         }
 
         .dark-theme .btn-test:hover {
             background-color: var(--gold-light);
+            box-shadow: 0 6px 20px rgba(196, 160, 110, 0.3);
         }
 
         /* Test 1: Timer & Cerchio respiratorio */
         .timer-circle {
-            width: 140px;
-            height: 140px;
+            width: 150px;
+            height: 150px;
             border-radius: 50%;
-            border: 4px solid var(--border);
+            border: 1px solid var(--border);
             display: flex;
             align-items: center;
             justify-content: center;
             font-family: var(--font-sans);
-            font-size: 32px;
+            font-size: 36px;
             font-weight: 300;
             color: var(--text-ink);
-            margin: 24px 0;
+            margin: 28px auto;
             position: relative;
-            background-color: rgba(0,0,0,0.02);
+            background: radial-gradient(circle, rgba(154, 116, 72, 0.05) 0%, rgba(154, 116, 72, 0.01) 70%);
+            box-shadow: inset 0 0 20px rgba(154, 116, 72, 0.05);
+            transition: all 0.5s var(--ease);
         }
 
         .dark-theme .timer-circle {
             border-color: var(--border-dark);
             color: #ffffff;
-            background-color: rgba(255,255,255,0.02);
+            background: radial-gradient(circle, rgba(196, 160, 110, 0.08) 0%, rgba(196, 160, 110, 0.02) 70%);
+            box-shadow: inset 0 0 20px rgba(196, 160, 110, 0.1);
         }
 
         .timer-circle.active {
@@ -158,43 +193,62 @@
         }
 
         @keyframes pulse-breathing {
-            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(154, 116, 72, 0.4); }
-            50% { transform: scale(1.08); box-shadow: 0 0 20px 10px rgba(154, 116, 72, 0.1); }
-            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(154, 116, 72, 0); }
+            0% { 
+                transform: scale(1); 
+                box-shadow: 0 0 0 0 rgba(154, 116, 72, 0.2), inset 0 0 20px rgba(154, 116, 72, 0.05); 
+            }
+            50% { 
+                transform: scale(1.12); 
+                box-shadow: 0 0 30px 15px rgba(154, 116, 72, 0.15), inset 0 0 30px rgba(154, 116, 72, 0.2); 
+                border-color: var(--gold-light); 
+            }
+            100% { 
+                transform: scale(1); 
+                box-shadow: 0 0 0 0 rgba(154, 116, 72, 0), inset 0 0 20px rgba(154, 116, 72, 0.05); 
+            }
         }
 
         /* Test 2: Blocco di lettura */
         .reading-block {
-            background-color: var(--bg-paper);
+            background-color: #ffffff;
             border: 1px solid var(--border);
-            padding: 24px;
-            border-radius: 8px;
+            padding: 32px;
+            border-radius: 12px;
             font-family: var(--font-serif);
-            font-size: 18px;
-            line-height: 1.6;
-            text-align: left;
-            margin-bottom: 24px;
+            font-size: clamp(17px, 2vw, 20px);
+            line-height: 1.65;
+            text-align: justify;
+            margin: 0 auto 28px auto;
             user-select: none;
-            max-width: 540px;
+            max-width: 560px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.02);
         }
 
         .dark-theme .reading-block {
             background-color: var(--bg-night-light);
             border-color: var(--border-dark);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+        }
+
+        .quiz-options-container {
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
         }
 
         .quiz-option {
             width: 100%;
             text-align: left;
-            padding: 16px 20px;
+            padding: 18px 24px;
             background-color: var(--bg-paper);
             border: 1px solid var(--border);
-            border-radius: 6px;
+            border-radius: 8px;
             font-family: var(--font-serif);
-            font-size: 15px;
-            margin-bottom: 12px;
+            font-size: 16px;
+            margin-bottom: 16px;
             cursor: pointer;
-            transition: all 0.2s var(--ease);
+            transition: all 0.3s var(--ease);
+            color: var(--text-ink);
         }
 
         .dark-theme .quiz-option {
@@ -206,11 +260,14 @@
         .quiz-option:hover {
             border-color: var(--gold);
             background-color: #ffffff;
+            transform: translateX(4px);
+            box-shadow: 0 4px 12px rgba(26, 33, 48, 0.04);
         }
 
         .dark-theme .quiz-option:hover {
             background-color: rgba(255,255,255,0.05);
             border-color: var(--gold-light);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
         }
 
         /* Diagnosi finale */
@@ -222,8 +279,8 @@
             font-size: 12px;
             font-weight: 600;
             text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 16px;
+            letter-spacing: 0.12em;
+            margin-bottom: 24px;
         }
 
         .badge-fail {
@@ -259,8 +316,8 @@
                 padding: 0 16px;
             }
             .test-card {
-                padding: 32px 20px;
-                min-height: 350px;
+                padding: 36px 24px;
+                min-height: 400px;
             }
             .test-title {
                 margin-bottom: 16px;
@@ -269,7 +326,6 @@
                 margin-bottom: 24px;
                 font-size: 14.5px;
             }
-            /* Su mobile mostriamo comunque il link Home per facilitare la navigazione */
             .header-container .header-nav {
                 display: flex !important;
                 gap: 16px;
@@ -294,7 +350,7 @@
         
         <div class="test-card" id="test-card">
             <!-- SCHERMATA 1: INTRODUZIONE -->
-            <div id="screen-intro">
+            <div id="screen-intro" class="test-screen" style="display: block;">
                 <div class="step-indicator">Esperimento interattivo</div>
                 <h1 class="test-title">La tua mente è programmata per correre?</h1>
                 <p class="test-description">
@@ -307,7 +363,7 @@
             </div>
 
             <!-- SCHERMATA 2: IL TEST DEL SILENZIO (INAZIONE) -->
-            <div id="screen-silence" style="display: none;">
+            <div id="screen-silence" class="test-screen" style="display: none;">
                 <div class="step-indicator">Fase 1: Inazione Intenzionale</div>
                 <h2 class="test-title">Rimani immobile per 10 secondi</h2>
                 <p class="test-description">
@@ -320,7 +376,7 @@
             </div>
 
             <!-- SCHERMATA 3: FALLIMENTO FASE 1 -->
-            <div id="screen-silence-fail" style="display: none;">
+            <div id="screen-silence-fail" class="test-screen" style="display: none;">
                 <span class="diagnosis-badge badge-fail">Attenzione Interrotta</span>
                 <h2 class="test-title">Sei caduto nel tranello dell'azione permanente.</h2>
                 <p class="test-description" id="silence-fail-msg">
@@ -333,7 +389,7 @@
             </div>
 
             <!-- SCHERMATA 4: SUCCESSO FASE 1 -->
-            <div id="screen-silence-success" style="display: none;">
+            <div id="screen-silence-success" class="test-screen" style="display: none;">
                 <span class="diagnosis-badge badge-success">Ottimo Controllo</span>
                 <h2 class="test-title">Ce l'hai fatta. Ma non cantare vittoria.</h2>
                 <p class="test-description">
@@ -343,7 +399,7 @@
             </div>
 
             <!-- SCHERMATA 5: TEST DI SCANNING (LETTURA VELOCE) -->
-            <div id="screen-reading" style="display: none;">
+            <div id="screen-reading" class="test-screen" style="display: none;">
                 <div class="step-indicator">Fase 2: Test di Scannerizzazione Visiva</div>
                 <h2 class="test-title" style="font-size: 20px;">Leggi attentamente questo paragrafo. Scomparirà tra 5 secondi.</h2>
                 <div class="reading-block" id="reading-text">
@@ -353,10 +409,10 @@
             </div>
 
             <!-- SCHERMATA 6: QUIZ COMPRENSIONE -->
-            <div id="screen-quiz" style="display: none;">
+            <div id="screen-quiz" class="test-screen" style="display: none;">
                 <div class="step-indicator">Fase 2: Comprensione del Testo</div>
                 <h2 class="test-title" style="font-size: 24px; margin-bottom: 24px;">Qual è l'effetto del cortisolo permanente citato nel testo?</h2>
-                <div style="width: 100%; max-width: 500px;">
+                <div class="quiz-options-container">
                     <button class="quiz-option" data-correct="false">Inibisce lo stimolo visivo e disattiva la dopamina.</button>
                     <button class="quiz-option" data-correct="true">Altera la memoria di lavoro degradando l'attenzione profonda.</button>
                     <button class="quiz-option" data-correct="false">Accelera i processi cognitivi rendendoci più reattivi.</button>
@@ -364,19 +420,16 @@
             </div>
 
             <!-- SCHERMATA 7: DIAGNOSI E RISULTATI FINALI -->
-            <div id="screen-results" style="display: none;">
+            <div id="screen-results" class="test-screen" style="display: none;">
                 <div class="step-indicator">La tua diagnosi</div>
                 <h2 class="test-title" id="results-title">Caricamento diagnosi...</h2>
                 <p class="test-description" id="results-description">
                     ...
                 </p>
                 <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 16px;">
-                    <a href="index.html#purchase" class="btn-test" id="cta-buy-book">Scopri come disintossicarti</a>
+                    <a href="index.html#purchase" class="btn-test" id="cta-buy-book">Scopri come rallentare</a>
                     <a href="index.html" class="btn-test" style="background-color: var(--text-muted);">Torna alla Home</a>
                 </div>
-                <a href="index.html" class="back-link" style="margin-top: 24px;">
-                    <span aria-hidden="true">←</span> Torna alla pagina del libro
-                </a>
             </div>
 
         </div>
@@ -442,12 +495,12 @@
                 // Disattiviamo gli ascoltatori precedenti prima di registrarli
                 stopListeningForInputs();
 
-                // Aspetta 1 secondo prima di attivare i sensori per evitare falsi negativi dovuti al clic iniziale
+                // Aspetta 1.2 secondi prima di attivare i sensori per evitare falsi negativi dovuti al clic iniziale
                 setTimeout(() => {
                     if (screens.silence.style.display === 'block') {
                         startListeningForInputs();
                     }
-                }, 400);
+                }, 1200);
 
                 silenceTimer = setInterval(() => {
                     silenceTimeLeft -= 0.1;
@@ -556,19 +609,28 @@
 
                 const resultsTitle = document.getElementById('results-title');
                 const resultsDescription = document.getElementById('results-description');
+                const ctaBtn = document.getElementById('cta-buy-book');
 
                 if (silenceFailed && !quizAnswerCorrect) {
+                    // Caso peggiore: fallito silenzio E quiz sbagliato
                     resultsTitle.innerText = "Iper-Velocità Cronica 🚨";
-                    resultsDescription.innerHTML = "Il tuo cervello è in modalità <strong>allerta costante</strong>. Non sei riuscito a restare immobile per 10 secondi e hai scannerizzato il testo in modo superficiale senza trarne il significato profondo. Questo è il tipico effetto del bombardamento informativo quotidiano: agisci senza riflettere e acquisisci informazioni senza comprendere.";
+                    resultsDescription.innerHTML = "Il tuo cervello è in modalità <strong>allerta costante</strong>. Non sei riuscito a restare immobile per 10 secondi e hai scannerizzato il testo in modo superficiale senza trarne il significato profondo. Questo è il tipico effetto del bombardamento informativo quotidiano: agisci senza riflettere e acquisisci informazioni senza comprendere. In questo libro troverai gli strumenti per uscire da questo ciclo.";
+                    ctaBtn.innerText = "Inizia a rallentare →";
                 } else if (silenceFailed && quizAnswerCorrect) {
+                    // Buona comprensione ma intolleranza alla quiete
                     resultsTitle.innerText = "Scanner Reattivo ⚡";
-                    resultsDescription.innerHTML = "Il tuo cervello è estremamente veloce nell'assorbire informazioni superficiali sotto stress (fase di scanning), ma ha una <strong>grave intolleranza alla quiete</strong> e all'inazione (fase di silenzio). Riesci a performare sotto pressione, ma il costo biologico in termini di affaticamento mentale a lungo termine è elevatissimo.";
+                    resultsDescription.innerHTML = "Il tuo cervello è estremamente veloce nell'assorbire informazioni anche sotto stress, ma ha una <strong>grave intolleranza alla quiete</strong>. Riesci a performare sotto pressione, ma il costo biologico è elevato. Il libro ti mostrerà perché la lentezza non è il contrario della produttività.";
+                    ctaBtn.innerText = "Scopri il costo nascosto →";
                 } else if (!silenceFailed && !quizAnswerCorrect) {
+                    // Quiete fisica ma attenzione profonda fragile
                     resultsTitle.innerText = "Contemplativo Frammentato 🌀";
-                    resultsDescription.innerHTML = "Riesci a concederti istanti di quiete fisica (hai superato la prova di silenzio), ma la tua attenzione profonda è comunque <strong>fragile</strong> sotto il bombardamento rapido delle informazioni. Tendi a perdere il significato del testo a favore di un sovraccarico cognitivo dovuto al flusso costante.";
+                    resultsDescription.innerHTML = "Riesci a concederti istanti di quiete fisica, ma la tua attenzione profonda è <strong>ancora fragile</strong> sotto il bombardamento rapido delle informazioni. Sai fermarti, ma fai ancora fatica ad estrarre significato da ciò che leggi. Il passo successivo è allenare la lettura lenta.";
+                    ctaBtn.innerText = "Allena l'attenzione profonda →";
                 } else {
+                    // Caso migliore: superato silenzio E quiz corretto
                     resultsTitle.innerText = "Mente in Equilibrio 🍃";
-                    resultsDescription.innerHTML = "Complimenti! Dimostri un ottimo controllo dell'inazione consapevole e un'attenzione profonda solida, capace di estrarre significato anche sotto pressione temporale. Sei una mosca bianca in questa era frenetica.";
+                    resultsDescription.innerHTML = "Dimostri un ottimo controllo dell'inazione consapevole e un'attenzione profonda solida. Sei già sulla strada giusta. <em>L'Arte di Rallentare</em> non è un manuale di recupero per te: è un compagno che <strong>consolida e approfondisce</strong> ciò che stai già praticando, con strumenti scientifici e filosofici per andare ancora più in là.";
+                    ctaBtn.innerText = "Vai oltre: scopri i 10 Protocolli →";
                 }
             }
         });
