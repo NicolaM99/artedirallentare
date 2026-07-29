@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,8 +10,8 @@
     <link rel="apple-touch-icon" href="cover.png">
 
     <!-- SEO Primario -->
-    <title>Test del Ritmo Mentale | L'Arte di Rallentare</title>
-    <meta name="description" content="Misura il tuo livello di iper-accelerazione mentale con questo test interattivo di attenzione e lettura profonda.">
+    <title>Mental Pace Test | The Art of Slowing Down</title>
+    <meta name="description" content="Measure your level of mental hyper-acceleration with this interactive test of attention and deep reading.">
     <meta name="author" content="Nicola Mastromarino">
 
     <!-- Fonts -->
@@ -338,7 +338,7 @@
     <!-- Header -->
     <header class="site-header" role="banner">
         <div class="header-container">
-            <a href="index.html" class="logo" aria-label="Torna alla Home">Nicola Mastromarino</a>
+            <a href="index.html" class="logo" aria-label="Back to Home">Nicola Mastromarino</a>
             <nav class="header-nav" aria-label="Navigazione secondaria">
                 <a href="index.html" class="nav-link">Home</a>
             </nav>
@@ -351,84 +351,84 @@
         <div class="test-card" id="test-card">
             <!-- SCHERMATA 1: INTRODUZIONE -->
             <div id="screen-intro" class="test-screen" style="display: block;">
-                <div class="step-indicator">Esperimento interattivo</div>
-                <h1 class="test-title">La tua mente è programmata per correre?</h1>
+                <div class="step-indicator">Interactive experiment</div>
+                <h1 class="test-title">Is your mind wired to run?</h1>
                 <p class="test-description">
-                    Viviamo immersi in flussi digitali veloci che plasmano la nostra biologia. Questo test misura in tempo reale il tuo livello di iper-accelerazione mentale attraverso due piccoli test scientifici di inazione e attenzione.
+                    We live immersed in fast digital flows that shape our biology. This test measures your level of mental hyper-acceleration in real time through two small scientific tests of inaction and attention.
                 </p>
-                <button class="btn-test" id="btn-start">Inizia l'Esperimento</button>
+                <button class="btn-test" id="btn-start">Start the Experiment</button>
                 <a href="index.html" class="back-link" style="margin-top: 24px;">
-                    <span aria-hidden="true">←</span> Torna alla pagina del libro
+                    <span aria-hidden="true">←</span> Back to the book page
                 </a>
             </div>
 
             <!-- SCHERMATA 2: IL TEST DEL SILENZIO (INAZIONE) -->
             <div id="screen-silence" class="test-screen" style="display: none;">
-                <div class="step-indicator">Fase 1: Inazione Intenzionale</div>
-                <h2 class="test-title">Rimani immobile per 10 secondi</h2>
+                <div class="step-indicator">Phase 1: Intentional Inaction</div>
+                <h2 class="test-title">Stay perfectly still for 10 seconds</h2>
                 <p class="test-description">
-                    Fermati. Non toccare il mouse, non fare scorrimento (scroll) e non premere tasti sulla tastiera. Respira e osserva lo scorrere dei secondi.
+                    Stop. Do not touch the mouse, do not scroll, and do not press any keys on the keyboard. Breathe and observe the passing seconds.
                 </p>
                 <div class="timer-circle" id="timer-display">10.0</div>
                 <p class="test-description" style="font-size: 13px; font-style: italic; margin-top: 16px; margin-bottom: 0;">
-                    Il test fallirà all'istante se rileveremo anche il minimo movimento.
+                    The test will fail instantly if we detect even the slightest movement.
                 </p>
             </div>
 
             <!-- SCHERMATA 3: FALLIMENTO FASE 1 -->
             <div id="screen-silence-fail" class="test-screen" style="display: none;">
-                <span class="diagnosis-badge badge-fail">Attenzione Interrotta</span>
-                <h2 class="test-title">Sei caduto nel tranello dell'azione permanente.</h2>
+                <span class="diagnosis-badge badge-fail">Attention Interrupted</span>
+                <h2 class="test-title">You fell into the trap of permanent action.</h2>
                 <p class="test-description" id="silence-fail-msg">
-                    Ti sei mosso dopo appena pochissimi secondi. Non preoccuparti, è perfettamente normale: il nostro cervello è condizionato a riempire ogni micro-vuoto con un'azione compulsiva o uno scorrimento dello schermo.
+                    You moved after just a few seconds. Don't worry, it's perfectly normal: our brain is conditioned to fill every micro-void with a compulsive action or screen scrolling.
                 </p>
                 <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-                    <button class="btn-test" id="btn-retry-silence" style="background-color: var(--text-muted);">Riprova la Fase 1</button>
-                    <button class="btn-test" id="btn-skip-to-reading">Prosegui comunque</button>
+                    <button class="btn-test" id="btn-retry-silence" style="background-color: var(--text-muted);">Retry Phase 1</button>
+                    <button class="btn-test" id="btn-skip-to-reading">Proceed anyway</button>
                 </div>
             </div>
 
             <!-- SCHERMATA 4: SUCCESSO FASE 1 -->
             <div id="screen-silence-success" class="test-screen" style="display: none;">
-                <span class="diagnosis-badge badge-success">Ottimo Controllo</span>
-                <h2 class="test-title">Ce l'hai fatta. Ma non cantare vittoria.</h2>
+                <span class="diagnosis-badge badge-success">Excellent Control</span>
+                <h2 class="test-title">You made it. But don't celebrate just yet.</h2>
                 <p class="test-description">
-                    Rimanere fermi in assenza di stimoli è difficile, ma resistere alla tentazione di "scannerizzare" il testo anziché leggerlo in profondità lo è ancora di più.
+                    Staying still in the absence of stimuli is difficult, but resisting the temptation to "scan" the text instead of reading it deeply is even more so.
                 </p>
-                <button class="btn-test" id="btn-go-to-reading">Inizia Fase 2</button>
+                <button class="btn-test" id="btn-go-to-reading">Start Phase 2</button>
             </div>
 
             <!-- SCHERMATA 5: TEST DI SCANNING (LETTURA VELOCE) -->
             <div id="screen-reading" class="test-screen" style="display: none;">
-                <div class="step-indicator">Fase 2: Test di Scannerizzazione Visiva</div>
-                <h2 class="test-title" style="font-size: 20px;">Leggi attentamente questo paragrafo. Scomparirà tra 5 secondi.</h2>
+                <div class="step-indicator">Phase 2: Visual Scanning Test</div>
+                <h2 class="test-title" style="font-size: 20px;">Read this paragraph carefully. It will disappear in 5 seconds.</h2>
                 <div class="reading-block" id="reading-text">
-                    La neuro-ecologia dimostra che il cortisolo permanente, generato dallo stato di allerta costante per le notifiche, altera progressivamente la nostra memoria di lavoro. Questo processo riduce la capacità di concentrazione profonda a lungo termine, inducendoci a cercare costantemente nuove informazioni veloci e frammentate.
+                    Neuro-ecology demonstrates that permanent cortisol, generated by the constant state of alert for notifications, progressively alters our working memory. This process reduces long-term deep concentration capacity, inducing us to constantly seek new, fast, and fragmented information.
                 </div>
                 <div class="timer-circle" id="reading-timer" style="width: 80px; height: 80px; font-size: 20px;">5</div>
             </div>
 
             <!-- SCHERMATA 6: QUIZ COMPRENSIONE -->
             <div id="screen-quiz" class="test-screen" style="display: none;">
-                <div class="step-indicator">Fase 2: Comprensione del Testo</div>
-                <h2 class="test-title" style="font-size: 24px; margin-bottom: 24px;">Qual è l'effetto del cortisolo permanente citato nel testo?</h2>
+                <div class="step-indicator">Phase 2: Text Comprehension</div>
+                <h2 class="test-title" style="font-size: 24px; margin-bottom: 24px;">What is the effect of permanent cortisol mentioned in the text?</h2>
                 <div class="quiz-options-container">
-                    <button class="quiz-option" data-correct="false">Inibisce lo stimolo visivo e disattiva la dopamina.</button>
-                    <button class="quiz-option" data-correct="true">Altera la memoria di lavoro degradando l'attenzione profonda.</button>
-                    <button class="quiz-option" data-correct="false">Accelera i processi cognitivi rendendoci più reattivi.</button>
+                    <button class="quiz-option" data-correct="false">It inhibits visual stimuli and deactivates dopamine.</button>
+                    <button class="quiz-option" data-correct="true">It alters working memory, degrading deep attention.</button>
+                    <button class="quiz-option" data-correct="false">It accelerates cognitive processes, making us more reactive.</button>
                 </div>
             </div>
 
             <!-- SCHERMATA 7: DIAGNOSI E RISULTATI FINALI -->
             <div id="screen-results" class="test-screen" style="display: none;">
-                <div class="step-indicator">La tua diagnosi</div>
-                <h2 class="test-title" id="results-title">Caricamento diagnosi...</h2>
+                <div class="step-indicator">Your diagnosis</div>
+                <h2 class="test-title" id="results-title">Loading diagnosis...</h2>
                 <p class="test-description" id="results-description">
                     ...
                 </p>
                 <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 16px;">
-                    <a href="index.html#purchase" class="btn-test" id="cta-buy-book">Scopri come rallentare</a>
-                    <a href="index.html" class="btn-test" style="background-color: var(--text-muted);">Torna alla Home</a>
+                    <a href="index.html#purchase" class="btn-test" id="cta-buy-book">Discover how to slow down</a>
+                    <a href="index.html" class="btn-test" style="background-color: var(--text-muted);">Back to Home</a>
                 </div>
             </div>
 
@@ -440,7 +440,7 @@
     <footer class="site-footer" style="padding: 24px 0; background-color: var(--bg-cream); border-top: 1px solid var(--border);" role="contentinfo">
         <div class="footer-container" style="display: flex; justify-content: center;">
             <p style="font-size: 12px; color: var(--text-muted); font-family: var(--font-sans);">
-                © 2026 Nicola Mastromarino · Pubblicazione Indipendente
+                © 2026 Nicola Mastromarino · Independent Publication
             </p>
         </div>
     </footer>
@@ -522,7 +522,7 @@
 
                 const secondsElapsed = (10.0 - silenceTimeLeft).toFixed(1);
                 const failMsg = document.getElementById('silence-fail-msg');
-                failMsg.innerHTML = `Ti sei mosso dopo appena <strong>${secondsElapsed} secondi</strong>. Non preoccuparti, è fisiologico: l'iper-stimolazione digitale ha abituato il tuo sistema nervoso a cercare stimoli o azioni ogni manciata di secondi.`;
+                failMsg.innerHTML = `You moved after just <strong>${secondsElapsed} seconds</strong>. Don't worry, it's physiological: digital hyper-stimulation has accustomed your nervous system to seek stimuli or actions every few seconds.`;
 
                 showScreen(screens.silenceFail);
             }
@@ -613,24 +613,24 @@
 
                 if (silenceFailed && !quizAnswerCorrect) {
                     // Caso peggiore: fallito silenzio E quiz sbagliato
-                    resultsTitle.innerText = "Iper-Velocità Cronica 🚨";
-                    resultsDescription.innerHTML = "Il tuo cervello è in modalità <strong>allerta costante</strong>. Non sei riuscito a restare immobile per 10 secondi e hai scannerizzato il testo in modo superficiale senza trarne il significato profondo. Questo è il tipico effetto del bombardamento informativo quotidiano: agisci senza riflettere e acquisisci informazioni senza comprendere. In questo libro troverai gli strumenti per uscire da questo ciclo.";
-                    ctaBtn.innerText = "Inizia a rallentare →";
+                    resultsTitle.innerText = "Chronic Hyper-Speed 🚨";
+                    resultsDescription.innerHTML = "Your brain is in <strong>constant alert</strong> mode. You couldn't stay still for 10 seconds and you superficially scanned the text without extracting its deep meaning. This is the typical effect of daily information bombardment: you act without reflecting and acquire information without understanding. In this book, you will find the tools to break this cycle.";
+                    ctaBtn.innerText = "Start slowing down →";
                 } else if (silenceFailed && quizAnswerCorrect) {
                     // Buona comprensione ma intolleranza alla quiete
-                    resultsTitle.innerText = "Scanner Reattivo ⚡";
-                    resultsDescription.innerHTML = "Il tuo cervello è estremamente veloce nell'assorbire informazioni anche sotto stress, ma ha una <strong>grave intolleranza alla quiete</strong>. Riesci a performare sotto pressione, ma il costo biologico è elevato. Il libro ti mostrerà perché la lentezza non è il contrario della produttività.";
-                    ctaBtn.innerText = "Scopri il costo nascosto →";
+                    resultsTitle.innerText = "Reactive Scanner ⚡";
+                    resultsDescription.innerHTML = "Your brain is extremely fast at absorbing information even under stress, but it has a <strong>severe intolerance to quiet</strong>. You can perform under pressure, but the biological cost is high. The book will show you why slowness is not the opposite of productivity.";
+                    ctaBtn.innerText = "Discover the hidden cost →";
                 } else if (!silenceFailed && !quizAnswerCorrect) {
                     // Quiete fisica ma attenzione profonda fragile
-                    resultsTitle.innerText = "Contemplativo Frammentato 🌀";
-                    resultsDescription.innerHTML = "Riesci a concederti istanti di quiete fisica, ma la tua attenzione profonda è <strong>ancora fragile</strong> sotto il bombardamento rapido delle informazioni. Sai fermarti, ma fai ancora fatica ad estrarre significato da ciò che leggi. Il passo successivo è allenare la lettura lenta.";
-                    ctaBtn.innerText = "Allena l'attenzione profonda →";
+                    resultsTitle.innerText = "Fragmented Contemplative 🌀";
+                    resultsDescription.innerHTML = "You manage to grant yourself moments of physical quiet, but your deep attention is <strong>still fragile</strong> under the rapid bombardment of information. You know how to stop, but you still struggle to extract meaning from what you read. The next step is to train slow reading.";
+                    ctaBtn.innerText = "Train deep attention →";
                 } else {
                     // Caso migliore: superato silenzio E quiz corretto
-                    resultsTitle.innerText = "Mente in Equilibrio 🍃";
-                    resultsDescription.innerHTML = "Dimostri un ottimo controllo dell'inazione consapevole e un'attenzione profonda solida. Sei già sulla strada giusta. <em>L'Arte di Rallentare</em> non è un manuale di recupero per te: è un compagno che <strong>consolida e approfondisce</strong> ciò che stai già praticando, con strumenti scientifici e filosofici per andare ancora più in là.";
-                    ctaBtn.innerText = "Vai oltre: scopri i 10 Protocolli →";
+                    resultsTitle.innerText = "Balanced Mind 🍃";
+                    resultsDescription.innerHTML = "You demonstrate excellent control of conscious inaction and solid deep attention. You are already on the right path. <em>The Art of Slowing Down</em> is not a recovery manual for you: it is a companion that <strong>consolidates and deepens</strong> what you are already practicing, with scientific and philosophical tools to go even further.";
+                    ctaBtn.innerText = "Go further: discover the 10 Protocols →";
                 }
             }
         });
