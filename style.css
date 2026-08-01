@@ -182,7 +182,7 @@ a { color: inherit; }
 .book-3d {
     position: relative;
     width: clamp(180px, 22vw, 270px);
-    aspect-ratio: 1 / 1.414; /* A5 */
+    aspect-ratio: 600 / 967; /* Match exact cover image proportions */
     border-radius: 2px 6px 6px 2px;
     overflow: hidden;
     box-shadow:
