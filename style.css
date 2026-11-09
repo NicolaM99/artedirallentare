@@ -74,12 +74,13 @@ a { color: inherit; }
 }
 
 .header-container {
-    max-width: var(--container);
+    max-width: 1140px;
     margin: 0 auto;
     padding: 0 var(--gutter);
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 16px;
 }
 
 .logo {
@@ -91,12 +92,15 @@ a { color: inherit; }
     text-transform: uppercase;
     color: var(--text-ink);
     text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .header-nav {
     display: flex;
     align-items: center;
-    gap: 32px;
+    gap: clamp(12px, 1.5vw, 24px);
+    white-space: nowrap;
 }
 
 .nav-link {
@@ -108,6 +112,8 @@ a { color: inherit; }
     color: var(--text-muted);
     text-decoration: none;
     transition: color 0.2s;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .nav-link:hover { color: var(--text-ink); }
@@ -120,15 +126,18 @@ a { color: inherit; }
     text-transform: uppercase;
     color: #fff;
     background-color: var(--text-ink);
-    padding: 9px 22px;
+    padding: 8px 18px;
     text-decoration: none;
     transition: background-color 0.2s var(--ease), transform 0.2s;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .nav-cta:hover {
     background-color: var(--gold);
     transform: translateY(-1px);
 }
+
 
 /* ── SEZIONE LABEL ──────────────────────────────────────────────────── */
 .section-label {
@@ -781,7 +790,7 @@ a { color: inherit; }
     transform: translateY(-6px) rotate(-45deg);
 }
 
-@media (max-width: 860px) {
+@media (max-width: 960px) {
     .menu-toggle {
         display: block;
     }
