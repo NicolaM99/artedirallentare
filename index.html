@@ -13,7 +13,7 @@
     <title>L'Arte di Rallentare nell'Era dell'Iper-Velocità | Nicola Mastromarino</title>
     <meta name="description" content="Il saggio che ti spiega perché sei sempre di fretta — e come smettere. Un percorso scientifico e filosofico per proteggere l'attenzione, ritrovare il ritmo e abitare davvero il presente.">
     <meta name="author" content="Nicola Mastromarino">
-    <meta name="keywords" content="rallentare, gestione del tempo, burnout, mindfulness, produttività, Seneca, attenzione profonda, kairos">
+    <meta name="keywords" content="rallentare, gestione del tempo, burnout, mindfulness, produttività, Seneca, attenzione profonda, kairos, evento presentazione libro, incontro culturale, Mottola, Nicola Mastromarino, Lucia Lobefaro">
 
     <!-- Canonical & Multilingual SEO (Hreflang) -->
     <link rel="canonical" href="https://www.artedirallentare.it/">
@@ -26,7 +26,7 @@
     <meta property="og:site_name" content="L'Arte di Rallentare">
     <meta property="og:url" content="https://www.artedirallentare.it/">
     <meta property="og:title" content="L'Arte di Rallentare nell'Era dell'Iper-Velocità">
-    <meta property="og:description" content="Un saggio scientifico e filosofico per chi è stanco di correre senza scegliere. Di Nicola Mastromarino.">
+    <meta property="og:description" content="Un saggio scientifico e filosofico per chi è stanco di correre senza scegliere. Di Nicola Mastromarino. Incontro di presentazione: Sabato 5 Dicembre 2026 a Mottola.">
     <meta property="og:image" content="https://www.artedirallentare.it/cover.png">
 
     <!-- Twitter Cards -->
@@ -42,41 +42,110 @@
 
     <link rel="stylesheet" href="style.css">
 
-    <!-- Schema Markup JSON-LD (SEO Avanzata per Libri) -->
+    <!-- Schema Markup JSON-LD (SEO Avanzata per Libri ed Eventi per Google Rich Snippets) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Book",
-      "name": "L'Arte di Rallentare nell'Era dell'Iper-Velocità",
-      "author": {
-        "@type": "Person",
-        "name": "Nicola Mastromarino",
-        "url": "https://www.artedirallentare.it/"
-      },
-      "url": "https://www.artedirallentare.it/",
-      "image": "https://www.artedirallentare.it/cover.png",
-      "description": "Il saggio che ti spiega perché sei sempre di fretta e come smettere. Un percorso scientifico e filosofico per proteggere l'attenzione, ritrovare il ritmo e abitare davvero il presente.",
-      "inLanguage": "it",
-      "publisher": {
-        "@type": "Organization",
-        "name": "Pubblicazione Indipendente"
-      },
-      "offers": [
+      "@graph": [
         {
-          "@type": "Offer",
-          "name": "Formato eBook Kindle",
-          "price": "4.99",
-          "priceCurrency": "EUR",
-          "availability": "https://schema.org/InStock",
-          "url": "https://www.amazon.it/dp/B0H96VYLCT"
+          "@type": "Book",
+          "@id": "https://www.artedirallentare.it/#book",
+          "name": "L'Arte di Rallentare nell'Era dell'Iper-Velocità",
+          "author": {
+            "@type": "Person",
+            "name": "Nicola Mastromarino",
+            "url": "https://www.artedirallentare.it/"
+          },
+          "url": "https://www.artedirallentare.it/",
+          "image": "https://www.artedirallentare.it/cover.png",
+          "description": "Il saggio che ti spiega perché sei sempre di fretta e come smettere. Un percorso scientifico e filosofico per proteggere l'attenzione, ritrovare il ritmo e abitare davvero il presente.",
+          "inLanguage": "it",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Pubblicazione Indipendente"
+          },
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Formato eBook Kindle",
+              "price": "4.99",
+              "priceCurrency": "EUR",
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.amazon.it/dp/B0H96VYLCT"
+            },
+            {
+              "@type": "Offer",
+              "name": "Formato Cartaceo",
+              "price": "12.99",
+              "priceCurrency": "EUR",
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.amazon.it/dp/B0H96HYCFG"
+            }
+          ]
         },
         {
-          "@type": "Offer",
-          "name": "Formato Cartaceo",
-          "price": "12.99",
-          "priceCurrency": "EUR",
-          "availability": "https://schema.org/InStock",
-          "url": "https://www.amazon.it/dp/B0H96HYCFG"
+          "@type": "Event",
+          "@id": "https://www.artedirallentare.it/#evento",
+          "name": "L'Arte di Rallentare nell'Era dell'Iper-Velocità — Incontro Culturale e Presentazione",
+          "description": "Un incontro tra scienza, neuroscienze ed esperienza per comprendere il rapporto con il tempo, proteggere l'attenzione e riscoprire il valore delle pause nella vita quotidiana. Con Nicola Mastromarino (AI Engineer) e Lucia Lobefaro (Fisioterapista e posturologa). Ingresso gratuito con prenotazione.",
+          "startDate": "2026-12-05T17:00:00+01:00",
+          "endDate": "2026-12-05T19:30:00+01:00",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "isAccessibleForFree": true,
+          "inLanguage": "it",
+          "typicalAgeRange": "16+",
+          "location": {
+            "@type": "Place",
+            "name": "Centro Culturale Protestante «Giuseppe Attilio Mollica»",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Via della Libertà, 4",
+              "addressLocality": "Mottola",
+              "postalCode": "74017",
+              "addressRegion": "TA",
+              "addressCountry": "IT"
+            },
+            "hasMap": "https://maps.app.goo.gl/q3Y2ha76bBuGy56y9"
+          },
+          "image": [
+            "https://www.artedirallentare.it/locandina-evento.png",
+            "https://www.artedirallentare.it/locandina-evento.webp",
+            "https://www.artedirallentare.it/cover.png"
+          ],
+          "url": "https://www.artedirallentare.it/#evento",
+          "workFeatured": {
+            "@type": "Book",
+            "name": "L'Arte di Rallentare nell'Era dell'Iper-Velocità",
+            "url": "https://www.artedirallentare.it/"
+          },
+          "performer": [
+            {
+              "@type": "Person",
+              "name": "Nicola Mastromarino",
+              "jobTitle": "Cloud AI Engineer & Autore",
+              "url": "https://www.artedirallentare.it/"
+            },
+            {
+              "@type": "Person",
+              "name": "Lucia Lobefaro",
+              "jobTitle": "Fisioterapista & Posturologa"
+            }
+          ],
+          "organizer": {
+            "@type": "Person",
+            "name": "Nicola Mastromarino",
+            "url": "https://www.artedirallentare.it/"
+          },
+          "offers": {
+            "@type": "Offer",
+            "name": "Partecipazione Gratuita con Prenotazione Posto",
+            "price": "0",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "validFrom": "2026-11-09T00:00:00+01:00",
+            "url": "https://forms.gle/uBMaGug7DjCiyYEv6"
+          }
         }
       ]
     }
@@ -96,6 +165,7 @@
                 <a href="#themes" class="nav-link">I Temi</a>
                 <a href="test.html" class="nav-link" style="color: var(--gold); font-weight: 600;">Fai il Test</a>
                 <a href="#protocols" class="nav-link">I Protocolli</a>
+                <a href="#evento" class="nav-link" style="color: var(--gold); font-weight: 600;">✦ Incontro 5 Dic</a>
                 <a href="#author" class="nav-link">L'Autore</a>
                 <a href="https://www.artedirallentare.it/en/" class="nav-link" title="English Version" style="font-weight: 600;">🇬🇧 EN</a>
                 <a href="#purchase" class="nav-cta" id="nav-buy-btn">Acquista</a>
@@ -119,6 +189,13 @@
                 </div>
 
                 <div class="hero-text-side">
+                    <div class="hero-event-callout">
+                        <a href="#evento" class="hero-event-badge">
+                            <span class="badge-pulse" aria-hidden="true"></span>
+                            <span><strong>Incontro dal vivo:</strong> Sabato 5 Dicembre 2026, Mottola (TA)</span>
+                            <span class="badge-arrow" aria-hidden="true">→</span>
+                        </a>
+                    </div>
                     <p class="hero-eyebrow">Saggistica · Crescita Personale</p>
                     <h1 class="book-title">L'Arte&nbsp;di<br>Rallentare</h1>
                     <p class="book-subtitle">nell'Era dell'Iper-Velocità</p>
@@ -292,6 +369,142 @@
                     <li class="protocol-item" id="protocol-5">La «Soglia dei Venti Minuti»</li>
                     <li class="protocol-item" style="opacity: 0.6; font-style: italic;">...e altri 5 strumenti pratici.</li>
                 </ol>
+            </div>
+        </section>
+
+        <!-- ── PROSSIMO EVENTO / PRESENTAZIONE ───────────────────────── -->
+        <section class="event-section" id="evento" aria-label="Incontro culturale e presentazione del libro">
+            <div class="event-container">
+                <header class="event-header">
+                    <p class="section-label">Incontro Culturale &amp; Presentazione</p>
+                    <h2 class="section-title">L'Arte di Rallentare nell'Era dell'Iper-Velocità</h2>
+                    <p class="event-subtitle">Architettura cognitiva, biologia dello stress e lucidità professionale</p>
+                    <p class="event-tagline-quote">«Stiamo scegliendo il nostro ritmo o stiamo semplicemente correndo?»</p>
+                </header>
+
+                <div class="event-grid">
+                    <!-- Colonna Locandina -->
+                    <div class="event-poster-wrapper">
+                        <div class="event-poster-frame">
+                            <picture>
+                                <source srcset="locandina-evento.webp" type="image/webp">
+                                <img src="locandina-evento.png" 
+                                     alt="Locandina ufficiale dell'incontro culturale: L'Arte di Rallentare nell'Era dell'Iper-Velocità con Nicola Mastromarino e Lucia Lobefaro a Mottola" 
+                                     class="event-poster-img"
+                                     width="724"
+                                     height="1024"
+                                     loading="lazy">
+                            </picture>
+                        </div>
+                        <p class="event-poster-caption">
+                            Locandina ufficiale dell'incontro · 
+                            <a href="locandina-evento.png" target="_blank" rel="noopener noreferrer" class="event-poster-link">
+                                Visualizza ad alta risoluzione ↗
+                            </a>
+                        </p>
+                    </div>
+
+                    <!-- Colonna Dettagli & Prenotazione -->
+                    <div class="event-content">
+                        <div class="event-lead-text">
+                            <p>
+                                Viviamo in un'epoca che ci chiede continuamente di accelerare, rispondere e produrre. Ma cosa accade alla nostra attenzione, al nostro equilibrio biologico e alla capacità di vivere autenticamente il presente?
+                            </p>
+                            <p>
+                                Questo incontro unisce <strong>scienza, neuroscienze ed esperienza pratica</strong> per esplorare i meccanismi della reattività cronica e riscoprire il valore insostituibile delle pause nella vita quotidiana e lavorativa.
+                            </p>
+                        </div>
+
+                        <div class="event-details-card">
+                            <!-- Griglia Coordinate -->
+                            <div class="event-meta-grid">
+                                <div class="event-meta-item">
+                                    <span class="event-meta-label">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                                        Quando
+                                    </span>
+                                    <span class="event-meta-val">Sabato 5 Dicembre 2026</span>
+                                    <span class="event-meta-sub">Ore 17:00</span>
+                                </div>
+
+                                <div class="event-meta-item">
+                                    <span class="event-meta-label">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                                        Dove
+                                    </span>
+                                    <span class="event-meta-val">Centro Culturale «Giuseppe Attilio Mollica»</span>
+                                    <span class="event-meta-sub">Via della Libertà, 4 — 74017 Mottola (TA)</span>
+                                    <a href="https://maps.app.goo.gl/q3Y2ha76bBuGy56y9" target="_blank" rel="noopener noreferrer" class="event-meta-link">
+                                        Indicazioni su Google Maps ↗
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Relatori -->
+                            <div class="event-speakers-wrap">
+                                <p class="event-speakers-title">Relatori &amp; Prospettive</p>
+                                <div class="event-speakers-list">
+                                    <div class="event-speaker">
+                                        <div class="speaker-avatar" aria-hidden="true">NM</div>
+                                        <div class="speaker-info">
+                                            <h3 class="speaker-name">Nicola Mastromarino</h3>
+                                            <p class="speaker-role">AI Engineer &amp; Autore del saggio</p>
+                                            <p class="speaker-desc">
+                                                Dall'esperienza quotidiana nell'ottimizzazione dell'Intelligenza Artificiale alla ricerca dei ritmi biologici umani: perché la velocità tecnologica richiede una rinnovata architettura dell'attenzione.
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="event-speaker">
+                                        <div class="speaker-avatar" aria-hidden="true">LL</div>
+                                        <div class="speaker-info">
+                                            <h3 class="speaker-name">Lucia Lobefaro</h3>
+                                            <p class="speaker-role">Fisioterapista &amp; Posturologa</p>
+                                            <p class="speaker-desc">
+                                                Seconda prospettiva dedicata alla consapevolezza corporea, all'esperienza biosomatica e agli effetti dello stress cronico sulla postura e sul sistema nervoso autonomo.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Badge Gratuito & Firmacopie -->
+                            <div class="event-free-badge-row">
+                                <div class="event-free-badge-text">
+                                    <strong>Partecipazione libera e gratuita.</strong><br>
+                                    La prenotazione serve per riservare il tuo posto a sedere in sala. Durante l'evento sarà inoltre possibile acquistare la copia cartacea del libro con dedica (€ 12,99, acquisto facoltativo).
+                                </div>
+                                <span class="event-free-pill">Ingresso Libero</span>
+                            </div>
+
+                            <!-- Azioni CTA -->
+                            <div class="event-cta-block">
+                                <div class="event-cta-actions">
+                                    <a href="https://forms.gle/uBMaGug7DjCiyYEv6" 
+                                       target="_blank" 
+                                       rel="noopener noreferrer" 
+                                       class="event-cta-primary" 
+                                       id="cta-event-register">
+                                        <span>Prenota il tuo posto gratuito</span>
+                                        <span aria-hidden="true">→</span>
+                                    </a>
+                                    <a href="https://maps.app.goo.gl/q3Y2ha76bBuGy56y9" 
+                                       target="_blank" 
+                                       rel="noopener noreferrer" 
+                                       class="event-cta-secondary" 
+                                       id="cta-event-maps">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" x2="9" y1="3" y2="18"/><line x1="15" x2="15" y1="6" y2="21"/></svg>
+                                        <span>Apri la mappa</span>
+                                    </a>
+                                </div>
+                                <p class="event-cta-subnote">
+                                    Modulo rapido via Google Form · Conferma immediata senza registrazione obbligatoria.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
