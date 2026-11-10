@@ -1,6 +1,8 @@
 {
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/evento", "destination": "/evento.html" }
+    { "source": "/evento", "destination": "/evento.html" },
+    { "source": "/test", "destination": "/test.html" },
+    { "source": "/en/test", "destination": "/en/test.html" }
   ]
 }
