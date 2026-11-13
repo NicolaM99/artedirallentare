@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://www.artedirallentare.it/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.artedirallentare.it/" />
@@ -13,12 +13,12 @@
   </url>
 
   <url>
-    <loc>https://www.artedirallentare.it/evento.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <loc>https://www.artedirallentare.it/evento</loc>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.artedirallentare.it/evento.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.artedirallentare.it/evento.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.artedirallentare.it/evento" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.artedirallentare.it/evento" />
   </url>
 
   <url>
@@ -32,23 +32,23 @@
   </url>
 
   <url>
-    <loc>https://www.artedirallentare.it/test.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <loc>https://www.artedirallentare.it/test</loc>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.artedirallentare.it/test.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.artedirallentare.it/en/test.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.artedirallentare.it/test.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.artedirallentare.it/test" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.artedirallentare.it/en/test" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.artedirallentare.it/test" />
   </url>
 
   <url>
-    <loc>https://www.artedirallentare.it/en/test.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <loc>https://www.artedirallentare.it/en/test</loc>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.artedirallentare.it/test.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.artedirallentare.it/en/test.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.artedirallentare.it/test.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.artedirallentare.it/test" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.artedirallentare.it/en/test" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.artedirallentare.it/test" />
   </url>
 
 </urlset>
