@@ -23,11 +23,15 @@
 
     <!-- Open Graph / Social -->
     <meta property="og:type" content="book">
+    <meta property="og:locale" content="it_IT">
+    <meta property="og:locale:alternate" content="en_US">
     <meta property="og:site_name" content="L'Arte di Rallentare">
     <meta property="og:url" content="https://www.artedirallentare.it/">
     <meta property="og:title" content="L'Arte di Rallentare nell'Era dell'Iper-Velocità">
     <meta property="og:description" content="Un saggio scientifico e filosofico per chi è stanco di correre senza scegliere. Di Nicola Mastromarino. Incontro di presentazione: Sabato 5 Dicembre 2026 a Mottola.">
     <meta property="og:image" content="https://www.artedirallentare.it/cover.png">
+    <meta property="og:image:width" content="689">
+    <meta property="og:image:height" content="1024">
 
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image">
@@ -109,10 +113,10 @@
             "hasMap": "https://maps.app.goo.gl/q3Y2ha76bBuGy56y9"
           },
           "image": [
-            "https://www.artedirallentare.it/POSTER_FINALE_v2.png",
+            "https://www.artedirallentare.it/locandina-evento.jpg",
             "https://www.artedirallentare.it/cover.png"
           ],
-          "url": "https://www.artedirallentare.it/#evento",
+          "url": "https://www.artedirallentare.it/evento",
           "workFeatured": {
             "@type": "Book",
             "name": "L'Arte di Rallentare nell'Era dell'Iper-Velocità",
@@ -181,7 +185,7 @@
                 <div class="hero-image-side">
                     <div class="book-wrapper">
                         <div class="book-3d" role="img" aria-label="Copertina del libro">
-                            <img src="cover.png" alt="Copertina: L'Arte di Rallentare nell'Era dell'Iper-Velocità di Nicola Mastromarino" loading="eager">
+                            <img src="cover.png" alt="Copertina: L'Arte di Rallentare nell'Era dell'Iper-Velocità di Nicola Mastromarino" width="689" height="1024" loading="eager" fetchpriority="high" decoding="async">
                         </div>
                         <div class="book-shadow" aria-hidden="true"></div>
                     </div>
@@ -385,12 +389,16 @@
                     <!-- Colonna Locandina -->
                     <div class="event-poster-wrapper">
                         <div class="event-poster-frame">
-                            <img src="POSTER_FINALE_v2.png" 
-                                 alt="Locandina ufficiale dell'incontro culturale: L'Arte di Rallentare nell'Era dell'Iper-Velocità con Nicola Mastromarino e Lucia Lobefaro a Mottola" 
-                                 class="event-poster-img"
-                                 width="724"
-                                 height="1024"
-                                 loading="lazy">
+                            <picture>
+                                <source srcset="locandina-evento.webp" type="image/webp">
+                                <img src="locandina-evento.jpg" 
+                                     alt="Locandina ufficiale dell'incontro culturale: L'Arte di Rallentare nell'Era dell'Iper-Velocità con Nicola Mastromarino e Lucia Lobefaro a Mottola" 
+                                     class="event-poster-img"
+                                     width="1200"
+                                     height="1697"
+                                     loading="lazy"
+                                     decoding="async">
+                            </picture>
                         </div>
                         <p class="event-poster-caption">
                             Locandina ufficiale dell'incontro · 

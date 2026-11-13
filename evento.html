@@ -22,21 +22,22 @@
 
     <!-- Open Graph / Social (Specifico per l'Evento e la Locandina) -->
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="it_IT">
     <meta property="og:site_name" content="L'Arte di Rallentare">
     <meta property="og:url" content="https://www.artedirallentare.it/evento">
     <meta property="og:title" content="Presentazione «L'Arte di Rallentare» — Sabato 5 Dicembre 2026, Mottola">
     <meta property="og:description" content="Incontro culturale con Nicola Mastromarino (AI Engineer) e Lucia Lobefaro (Fisioterapista). Architettura cognitiva, biologia dello stress e lucidità professionale. Ingresso gratuito.">
-    <meta property="og:image" content="https://www.artedirallentare.it/POSTER_FINALE_v2.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="724">
-    <meta property="og:image:height" content="1024">
+    <meta property="og:image" content="https://www.artedirallentare.it/locandina-evento.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1697">
     <meta property="og:image:alt" content="Locandina dell'incontro culturale L'Arte di Rallentare a Mottola">
 
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Presentazione «L'Arte di Rallentare» — Mottola, 5 Dicembre 2026">
     <meta name="twitter:description" content="Incontro culturale con Nicola Mastromarino e Lucia Lobefaro. Architettura cognitiva e biologia dello stress. Ingresso gratuito con prenotazione.">
-    <meta name="twitter:image" content="https://www.artedirallentare.it/POSTER_FINALE_v2.png">
+    <meta name="twitter:image" content="https://www.artedirallentare.it/locandina-evento.jpg">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -74,7 +75,7 @@
         "hasMap": "https://maps.app.goo.gl/q3Y2ha76bBuGy56y9"
       },
       "image": [
-        "https://www.artedirallentare.it/POSTER_FINALE_v2.png",
+        "https://www.artedirallentare.it/locandina-evento.jpg",
         "https://www.artedirallentare.it/cover.png"
       ],
       "url": "https://www.artedirallentare.it/evento",
@@ -152,12 +153,17 @@
                     <!-- Colonna Locandina -->
                     <div class="event-poster-wrapper">
                         <div class="event-poster-frame">
-                            <img src="POSTER_FINALE_v2.png" 
-                                 alt="Locandina dell'incontro: L'Arte di Rallentare nell'Era dell'Iper-Velocità con Nicola Mastromarino e Lucia Lobefaro a Mottola" 
-                                 class="event-poster-img"
-                                 width="724"
-                                 height="1024"
-                                 loading="eager">
+                            <picture>
+                                <source srcset="locandina-evento.webp" type="image/webp">
+                                <img src="locandina-evento.jpg" 
+                                     alt="Locandina dell'incontro: L'Arte di Rallentare nell'Era dell'Iper-Velocità con Nicola Mastromarino e Lucia Lobefaro a Mottola" 
+                                     class="event-poster-img"
+                                     width="1200"
+                                     height="1697"
+                                     loading="eager"
+                                     fetchpriority="high"
+                                     decoding="async">
+                            </picture>
                         </div>
                         <p class="event-poster-caption">
                             Locandina ufficiale · 
