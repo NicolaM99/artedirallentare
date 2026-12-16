@@ -5,13 +5,13 @@
 ## Pagine Principali (Italiano)
 
 - [Home e Presentazione del Libro](https://www.artedirallentare.it/): Pagina principale in italiano con sinossi, temi chiave (cortisolo, attenzione profonda, differenza tra Chronos e Kairos), i 10 protocolli pratici, biografia dell'autore e link ufficiali Amazon (eBook Kindle e cartaceo).
-- [Incontro Culturale — Sabato 5 Dicembre 2026](https://www.artedirallentare.it/evento): Pagina ufficiale dell'evento dal vivo a Mottola (TA) presso il Centro Culturale Protestante «Giuseppe Attilio Mollica» (Via della Libertà, 4), ore 17:00, con Nicola Mastromarino (AI Engineer e Autore) e Lucia Lobefaro (Fisioterapista e Posturologa). Partecipazione gratuita su prenotazione e firmacopie.
-- [Test del Ritmo Mentale](https://www.artedirallentare.it/test): Esperimento interattivo in due fasi (prova di inazione intenzionale di 10 secondi e test di lettura profonda) per misurare il livello di iper-accelerazione mentale.
+- [Incontro Culturale — Sabato 5 Dicembre 2026](https://www.artedirallentare.it/evento): Pagina ufficiale dell'evento dal vivo a Mottola (TA) presso il Centro Culturale Protestante «Giuseppe Attilio Mollica» (Via della Libertà, 4), ore 17:00, con Nicola Mastromarino (AI Engineer e Autore) e Lucia Lobefaro (Fisioterapista e Posturologa). Evento concluso: racconto, fotografie e locandina.
+- [Test del Ritmo Mentale](https://www.artedirallentare.it/test): Esperimento interattivo in due fasi (prova di inazione intenzionale di 10 secondi e test di lettura profonda) come esercizio informale di attenzione, non validato clinicamente.
 
 ## English Edition
 
 - [The Art of Slowing Down in the Age of Hyper-Speed](https://www.artedirallentare.it/en/): Official English page of the book by Nicola Mastromarino, covering core themes, protocols, author biography, and Amazon US/International purchase links.
-- [Mental Pace Test (English)](https://www.artedirallentare.it/en/test): Interactive two-step test measuring intentional inaction and deep reading attention.
+- [Mental Pace Test (English)](https://www.artedirallentare.it/en/test): Interactive two-step test exploring intentional inaction and reading attention; not a validated assessment.
 
 ## Risorse Tecniche e Dati Strutturati
 

@@ -56,9 +56,9 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../style.css?v=4">
     <style>
         /* Stili specifici per l'applicazione interattiva del Test */
         .test-body {
@@ -370,7 +370,15 @@
                 gap: 16px;
             }
         }
-    </style>
+    
+        .test-card, .test-card:hover, .test-card.dark-theme { border-radius: 0; box-shadow: none; transform: none; }
+        .test-card { padding: clamp(20px, 5vw, 48px); }
+        .test-title { font-weight: 400; }
+        .btn-test, .btn-test:hover, .dark-theme .btn-test, .dark-theme .btn-test:hover, .reading-block, .dark-theme .reading-block, .quiz-option { border-radius: 0; box-shadow: none; transform: none; }
+        .timer-circle, .dark-theme .timer-circle { background: none; box-shadow: none; }
+        .timer-circle.active { animation: none; }
+        .reading-block { user-select: text; }
+        </style>
 </head>
 <body class="test-body">
 
@@ -392,6 +400,7 @@
             <div id="screen-intro" class="test-screen" style="display: block;">
                 <div class="step-indicator">Interactive experiment</div>
                 <h1 class="test-title">Is your mind wired to run?</h1>
+                <p class="test-description">An informal exercise in attention, not a validated psychological or medical assessment.</p>
                 <p class="test-description">
                     We live immersed in fast digital flows that shape our biology. This test measures your level of mental hyper-acceleration in real time through two small scientific tests of inaction and attention.
                 </p>
@@ -461,7 +470,7 @@
             <!-- SCHERMATA 7: DIAGNOSI E RISULTATI FINALI -->
             <div id="screen-results" class="test-screen" style="display: none;">
                 <div class="step-indicator">Your diagnosis</div>
-                <h2 class="test-title" id="results-title">Loading diagnosis...</h2>
+                <h2 class="test-title" id="results-title">Exercise result</h2>
                 <p class="test-description" id="results-description">
                     ...
                 </p>
