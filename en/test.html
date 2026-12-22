@@ -22,11 +22,14 @@
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="it_IT">
     <meta property="og:site_name" content="The Art of Slowing Down">
     <meta property="og:url" content="https://www.artedirallentare.it/en/test">
     <meta property="og:title" content="Mental Pace Test | The Art of Slowing Down">
     <meta property="og:description" content="Measure your level of mental hyper-acceleration with this interactive test of attention and deep reading.">
     <meta property="og:image" content="https://www.artedirallentare.it/en/cover.png">
+    <meta property="og:image:alt" content="Cover of The Art of Slowing Down in the Age of Hyper-Speed">
 
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image">
@@ -41,8 +44,8 @@
       "@type": "WebApplication",
       "name": "Mental Pace Test | The Art of Slowing Down",
       "url": "https://www.artedirallentare.it/en/test",
-      "description": "Interactive experiment and scientific test to measure your level of mental hyper-acceleration, inaction, and deep reading.",
-      "applicationCategory": "HealthApplication",
+      "description": "Interactive experiment exploring intentional inaction and deep reading attention.",
+      "applicationCategory": "EducationalApplication",
       "operatingSystem": "All",
       "inLanguage": "en",
       "author": {
@@ -58,7 +61,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="../style.css?v=4">
+    <link rel="stylesheet" href="../style.css?v=5">
     <style>
         /* Stili specifici per l'applicazione interattiva del Test */
         .test-body {
@@ -144,6 +147,10 @@
             color: var(--text-ink);
             margin-bottom: 24px;
             font-weight: 700;
+        }
+
+        .dark-theme .step-indicator {
+            color: var(--gold-light);
         }
 
         .dark-theme .test-title {
@@ -324,12 +331,12 @@
 
         .badge-fail {
             background-color: #fee2e2;
-            color: #ef4444;
+            color: #b91c1c;
         }
 
         .badge-success {
             background-color: #d1fae5;
-            color: #10b981;
+            color: #047857;
         }
 
         .back-link {
@@ -381,12 +388,13 @@
         </style>
 </head>
 <body class="test-body">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <!-- Header -->
     <header class="site-header" role="banner">
         <div class="header-container">
             <a href="/en/" class="logo" aria-label="Back to Home">Nicola Mastromarino</a>
-            <nav class="header-nav" aria-label="Navigazione secondaria">
+            <nav class="header-nav" aria-label="Secondary navigation">
                 <a href="/en/" class="nav-link">Home</a>
             </nav>
         </div>
@@ -404,7 +412,7 @@
                 <p class="test-description">
                     We live immersed in fast digital flows that shape our biology. This test measures your level of mental hyper-acceleration in real time through two small scientific tests of inaction and attention.
                 </p>
-                <button class="btn-test" id="btn-start">Start the Experiment</button>
+                <button type="button" class="btn-test" id="btn-start">Start the Experiment</button>
                 <a href="/en/" class="back-link" style="margin-top: 24px;">
                     <span aria-hidden="true">←</span> Back to the book page
                 </a>
@@ -426,30 +434,30 @@
             <!-- SCHERMATA 3: FALLIMENTO FASE 1 -->
             <div id="screen-silence-fail" class="test-screen" style="display: none;">
                 <span class="diagnosis-badge badge-fail">Attention Interrupted</span>
-                <h2 class="test-title">You fell into the trap of permanent action.</h2>
-                <p class="test-description" id="silence-fail-msg">
+                <h2 class="test-title" tabindex="-1">You fell into the trap of permanent action.</h2>
+                <p class="test-description" id="silence-fail-msg" aria-live="polite">
                     You moved after just a few seconds. Don't worry, it's perfectly normal: our brain is conditioned to fill every micro-void with a compulsive action or screen scrolling.
                 </p>
                 <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-                    <button class="btn-test" id="btn-retry-silence" style="background-color: var(--text-muted);">Retry Phase 1</button>
-                    <button class="btn-test" id="btn-skip-to-reading">Proceed anyway</button>
+                    <button type="button" class="btn-test" id="btn-retry-silence" style="background-color: var(--text-muted);">Retry Phase 1</button>
+                    <button type="button" class="btn-test" id="btn-skip-to-reading">Proceed anyway</button>
                 </div>
             </div>
 
             <!-- SCHERMATA 4: SUCCESSO FASE 1 -->
             <div id="screen-silence-success" class="test-screen" style="display: none;">
                 <span class="diagnosis-badge badge-success">Excellent Control</span>
-                <h2 class="test-title">You made it. But don't celebrate just yet.</h2>
+                <h2 class="test-title" tabindex="-1">You made it. But don't celebrate just yet.</h2>
                 <p class="test-description">
                     Staying still in the absence of stimuli is difficult, but resisting the temptation to "scan" the text instead of reading it deeply is even more so.
                 </p>
-                <button class="btn-test" id="btn-go-to-reading">Start Phase 2</button>
+                <button type="button" class="btn-test" id="btn-go-to-reading">Start Phase 2</button>
             </div>
 
             <!-- SCHERMATA 5: TEST DI SCANNING (LETTURA VELOCE) -->
             <div id="screen-reading" class="test-screen" style="display: none;">
                 <div class="step-indicator">Phase 2: Visual Scanning Test</div>
-                <h2 class="test-title" style="font-size: 20px;">Read this paragraph carefully. It will disappear in 5 seconds.</h2>
+                <h2 class="test-title" style="font-size: 20px;" tabindex="-1">Read this paragraph carefully. It will disappear in 5 seconds.</h2>
                 <div class="reading-block" id="reading-text">
                     Neuro-ecology demonstrates that permanent cortisol, generated by the constant state of alert for notifications, progressively alters our working memory. This process reduces long-term deep concentration capacity, inducing us to constantly seek new, fast, and fragmented information.
                 </div>
@@ -459,18 +467,18 @@
             <!-- SCHERMATA 6: QUIZ COMPRENSIONE -->
             <div id="screen-quiz" class="test-screen" style="display: none;">
                 <div class="step-indicator">Phase 2: Text Comprehension</div>
-                <h2 class="test-title" style="font-size: 24px; margin-bottom: 24px;">What is the effect of permanent cortisol mentioned in the text?</h2>
+                <h2 class="test-title" style="font-size: 24px; margin-bottom: 24px;" tabindex="-1">What is the effect of permanent cortisol mentioned in the text?</h2>
                 <div class="quiz-options-container">
-                    <button class="quiz-option" data-correct="false">It inhibits visual stimuli and deactivates dopamine.</button>
-                    <button class="quiz-option" data-correct="true">It alters working memory, degrading deep attention.</button>
-                    <button class="quiz-option" data-correct="false">It accelerates cognitive processes, making us more reactive.</button>
+                    <button type="button" class="quiz-option" data-correct="false">It inhibits visual stimuli and deactivates dopamine.</button>
+                    <button type="button" class="quiz-option" data-correct="true">It alters working memory, degrading deep attention.</button>
+                    <button type="button" class="quiz-option" data-correct="false">It accelerates cognitive processes, making us more reactive.</button>
                 </div>
             </div>
 
             <!-- SCHERMATA 7: DIAGNOSI E RISULTATI FINALI -->
             <div id="screen-results" class="test-screen" style="display: none;">
                 <div class="step-indicator">Your diagnosis</div>
-                <h2 class="test-title" id="results-title">Exercise result</h2>
+                <h2 class="test-title" id="results-title" tabindex="-1" aria-live="polite">Exercise result</h2>
                 <p class="test-description" id="results-description">
                     ...
                 </p>
@@ -524,6 +532,10 @@
                     screen.style.display = 'none';
                 });
                 screenToShow.style.display = 'block';
+                const heading = screenToShow.querySelector('h2[tabindex="-1"]');
+                if (heading) {
+                    heading.focus({ preventScroll: true });
+                }
             }
 
             // --- FASE 1: TEST DEL SILENZIO ---

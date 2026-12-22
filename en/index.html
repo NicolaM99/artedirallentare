@@ -44,80 +44,91 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="../style.css?v=4">
+    <link rel="stylesheet" href="../style.css?v=5">
 
     <!-- Schema Markup JSON-LD (SEO Avanzata per Libri) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Book",
-      "name": "The Art of Slowing Down in the Age of Hyper-Speed",
-      "alternateName": "The Art of Slowing Down",
-      "author": {
-        "@type": "Person",
-        "name": "Nicola Mastromarino",
-        "jobTitle": "Cloud AI Engineer",
-        "sameAs": [
-          "https://www.linkedin.com/in/nicola-mastromarino-3a3b74189/",
-          "https://www.instagram.com/nicola.mastro_/"
-        ]
-      },
-      "url": "https://www.artedirallentare.it/en/",
-      "image": "https://www.artedirallentare.it/en/cover.png",
-      "description": "A guide to reclaiming your pace, protecting your attention, and inhabiting the present in a world that never stops.",
-      "inLanguage": "en",
-      "genre": ["Non-Fiction", "Self-Help", "Personal Growth", "Technology & Society"],
-      "workExample": [
+      "@graph": [
         {
-          "@type": "Book",
-          "bookFormat": "https://schema.org/EBook",
-          "isbn": "B0HBXHFWL4",
-          "offers": {
-            "@type": "Offer",
-            "price": "0.00",
-            "priceCurrency": "USD",
-            "availability": "https://schema.org/InStock",
-            "url": "https://www.amazon.com/dp/B0HBXHFWL4"
-          }
+          "@type": "WebSite",
+          "@id": "https://www.artedirallentare.it/en/#website",
+          "url": "https://www.artedirallentare.it/en/",
+          "name": "The Art of Slowing Down in the Age of Hyper-Speed",
+          "inLanguage": "en"
         },
         {
           "@type": "Book",
-          "bookFormat": "https://schema.org/Paperback",
-          "isbn": "B0HBX74JTZ",
-          "offers": {
-            "@type": "Offer",
-            "price": "15.99",
-            "priceCurrency": "USD",
-            "availability": "https://schema.org/InStock",
-            "url": "https://www.amazon.com/dp/B0HBX74JTZ"
-          }
+          "@id": "https://www.artedirallentare.it/en/#book",
+          "name": "The Art of Slowing Down in the Age of Hyper-Speed",
+          "alternateName": "The Art of Slowing Down",
+          "author": {
+            "@type": "Person",
+            "name": "Nicola Mastromarino",
+            "jobTitle": "Cloud AI Engineer",
+            "sameAs": [
+              "https://www.linkedin.com/in/nicola-mastromarino-3a3b74189/",
+              "https://www.instagram.com/nicola.mastro_/"
+            ]
+          },
+          "url": "https://www.artedirallentare.it/en/",
+          "image": "https://www.artedirallentare.it/en/cover.png",
+          "description": "A guide to reclaiming your pace, protecting your attention, and inhabiting the present in a world that never stops.",
+          "inLanguage": "en",
+          "genre": ["Non-Fiction", "Self-Help", "Personal Growth", "Technology & Society"],
+          "workExample": [
+            {
+              "@type": "Book",
+              "bookFormat": "https://schema.org/EBook",
+              "offers": {
+                "@type": "Offer",
+                "price": "8.99",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": "https://www.amazon.com/dp/B0HBXHFWL4"
+              }
+            },
+            {
+              "@type": "Book",
+              "bookFormat": "https://schema.org/Paperback",
+              "offers": {
+                "@type": "Offer",
+                "price": "15.99",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": "https://www.amazon.com/dp/B0HBX74JTZ"
+              }
+            }
+          ]
         }
       ]
     }
     </script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <!-- ── HEADER ─────────────────────────────────────────────────────── -->
     <header class="site-header" role="banner">
         <div class="header-container">
             <a href="/en/" class="logo" aria-label="Nicola Mastromarino">Nicola Mastromarino</a>
-            <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+            <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
                 <span class="hamburger"></span>
             </button>
-            <nav class="header-nav" aria-label="Main navigation">
+            <nav class="header-nav" id="primary-nav" aria-label="Main navigation">
                 <a href="#synopsis" class="nav-link">The Book</a>
                 <a href="#themes" class="nav-link">The Themes</a>
                 <a href="/en/test" class="nav-link" style="color: var(--gold); font-weight: 600;">Take the Test</a>
                 <a href="#protocols" class="nav-link">The Protocols</a>
                 <a href="#author" class="nav-link">The Author</a>
-                <a href="https://www.artedirallentare.it/" class="nav-link" title="Versione Italiana" style="font-weight: 600;">IT</a>
+                <a href="/" class="nav-link" title="Versione Italiana" style="font-weight: 600;">IT</a>
                 <a href="#purchase" class="nav-cta" id="nav-buy-btn">Buy Now</a>
             </nav>
         </div>
     </header>
 
-    <main>
+    <main id="main-content">
 
         <!-- ── HERO ───────────────────────────────────────────────────── -->
         <section class="hero-section" aria-label="Book presentation" id="hero">
@@ -125,7 +136,7 @@
 
                 <div class="hero-image-side">
                     <div class="book-wrapper">
-                        <div class="book-3d" role="img" aria-label="Book cover">
+                        <div class="book-3d">
                             <img src="cover.png" alt="Cover: The Art of Slowing Down in the Age of Hyper-Speed by Nicola Mastromarino" width="652" height="1024" loading="eager" fetchpriority="high" decoding="async">
                         </div>
                         
@@ -190,7 +201,7 @@
         <section class="test-banner-section" aria-label="Interactive test" style="background-color: var(--bg-cream); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 40px 0; text-align: center;">
             <div class="test-banner-container" style="max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 24px;">
                 <div style="text-align: left; max-width: 600px;">
-                    <h3 style="font-family: var(--font-serif); font-size: 22px; color: var(--text-ink); margin-bottom: 8px;">Is your mind wired for hyper-speed?</h3>
+                    <h2 style="font-family: var(--font-serif); font-size: 22px; color: var(--text-ink); margin-bottom: 8px;">Is your mind wired for hyper-speed?</h2>
                     <p style="font-family: var(--font-sans); font-size: 14px; color: var(--text-muted); line-height: 1.5; margin-bottom: 0;">Take our 15-second interactive experiment. Measure your tolerance for silence and deep reading.</p>
                 </div>
                 <a href="/en/test" class="cta-primary" style="background-color: var(--text-ink); color: #ffffff; text-decoration: none; padding: 12px 24px; border-radius: 0; font-family: var(--font-sans); font-size: 14px; font-weight: 500; display: inline-flex; align-items: center; gap: 8px; transition: background-color 0.2s var(--ease);">
@@ -304,7 +315,7 @@
                     <li class="protocol-item" id="protocol-3"><strong>The «Productive Sabotage» Test</strong><br><span style="font-size: 0.9em; opacity: 0.8; font-weight: normal;">How to say no to a useless task without feeling guilty.</span></li>
                     <li class="protocol-item" id="protocol-4">The «Anchor Point» Protocol</li>
                     <li class="protocol-item" id="protocol-5">The «Twenty-Minute Threshold»</li>
-                    <li class="protocol-item" style="opacity: 0.6; font-style: italic;">...and 5 other practical tools.</li>
+                    <li class="protocol-item" style="color: var(--text-muted); font-style: italic;">...and 5 other practical tools.</li>
                 </ol>
             </div>
         </section>
@@ -393,6 +404,16 @@
                         headerNav.classList.remove('active');
                         document.body.style.overflow = '';
                     });
+                });
+
+                // Close menu with Escape key
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && headerNav.classList.contains('active')) {
+                        menuToggle.setAttribute('aria-expanded', 'false');
+                        headerNav.classList.remove('active');
+                        document.body.style.overflow = '';
+                        menuToggle.focus();
+                    }
                 });
             }
         });

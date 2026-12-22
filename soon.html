@@ -20,7 +20,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="style.css?v=5">
     <style>
         .soon-body {
             min-height: 100vh;
@@ -115,7 +115,6 @@
             font-size: 14px;
             background-color: #ffffff;
             color: var(--text-ink);
-            outline: none;
             transition: border-color 0.2s var(--ease);
         }
 
@@ -162,6 +161,7 @@
     </style>
 </head>
 <body class="soon-body">
+    <a href="#main-content" class="skip-link">Vai al contenuto principale</a>
 
     <!-- Header -->
     <header class="site-header" role="banner">
@@ -171,7 +171,7 @@
     </header>
 
     <!-- Main -->
-    <main class="soon-container">
+    <main class="soon-container" id="main-content">
         <div class="soon-card">
             <span class="soon-icon" aria-hidden="true">❧</span>
             <h1 class="soon-title">Stiamo scaldando i motori...</h1>
@@ -186,7 +186,7 @@
                     Lascia la tua email per ricevere una notifica non appena il libro sarà acquistabile:
                 </p>
                 <form id="subscribe-form" class="subscribe-form" action="https://formspree.io/f/mnjkrnvj" method="POST">
-                    <input type="email" name="email" class="subscribe-input" placeholder="Inserisci la tua email..." required>
+                    <input type="email" name="email" class="subscribe-input" aria-label="Indirizzo email" autocomplete="email" placeholder="Inserisci la tua email..." required>
                     <button type="submit" class="btn-subscribe">Notificami</button>
                 </form>
                 <div id="subscribe-message" style="display: none; font-family: var(--font-sans); font-size: 13px; color: var(--gold); margin-top: 16px; font-weight: 600;">
