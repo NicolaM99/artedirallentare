@@ -163,17 +163,7 @@ def run_browser_checks(base_url: str) -> list[str]:
                 page.on("pageerror", on_pageerror)
                 page.on("response", on_response)
 
-                resp = page.goto(base_url + spec["path"], wait_until="domcontentloaded", timeout=20000)
-                page.evaluate("""async () => {
-                    const step = Math.max(window.innerHeight, 600);
-                    for (let y = 0; y <= document.body.scrollHeight; y += step) {
-                        window.scrollTo(0, y);
-                        await new Promise(r => setTimeout(r, 40));
-                    }
-                    window.scrollTo(0, 0);
-                }""")
-                page.wait_for_timeout(250)
-
+                resp = page.goto(base_url + spec["path"], wait_until="load", timeout=20000)
                 page.keyboard.press("Tab")
                 skip_focused = page.evaluate("""() => {
                     const el = document.activeElement;
@@ -181,6 +171,22 @@ def run_browser_checks(base_url: str) -> list[str]:
                     const r = el.getBoundingClientRect();
                     return r.top >= 0 && r.width > 0 && r.height > 0;
                 }""")
+
+                page.evaluate("""async () => {
+                    const imgs = Array.from(document.querySelectorAll('img'));
+                    for (const img of imgs) {
+                        img.scrollIntoView({ behavior: 'instant', block: 'center' });
+                        if (!img.complete || img.naturalWidth === 0) {
+                            await new Promise((resolve) => {
+                                const timer = setTimeout(resolve, 4000);
+                                img.addEventListener('load', () => { clearTimeout(timer); resolve(); }, { once: true });
+                                img.addEventListener('error', () => { clearTimeout(timer); resolve(); }, { once: true });
+                            });
+                        }
+                    }
+                    window.scrollTo(0, 0);
+                }""")
+                page.wait_for_timeout(150)
 
                 data = page.evaluate("""() => {
                     const lang = document.documentElement.getAttribute('lang');
